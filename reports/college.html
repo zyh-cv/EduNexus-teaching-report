@@ -3439,6 +3439,56 @@ body:not(.reading) .slide[data-slide-id="83"][data-layout="teaching-story"] .sto
 body:not(.reading) .slide[data-slide-id="83"][data-layout="teaching-story"] .story-student h3 { font-size:31px; margin:14px 0 16px; }
 body:not(.reading) .slide[data-slide-id="83"][data-layout="teaching-story"] .story-student p { font-size:28px; line-height:1.55; }
 </style>
+<style id="background-challenges-v5">
+/* Rebalance only slides 3 and 4 after their content reduction. */
+body:not(.reading) .slide[data-layout="teaching-story"]:is([data-slide-id="80"],[data-slide-id="83"]) .slide-content {
+  justify-content:flex-start; margin-block:24px 24px;
+}
+body:not(.reading) .slide[data-layout="teaching-story"]:is([data-slide-id="80"],[data-slide-id="83"]) .story-body {
+  height:100%; min-height:0;
+}
+body:not(.reading) .slide[data-slide-id="80"][data-layout="teaching-story"] .story-scenarios {
+  height:100%; min-height:0; grid-template-rows:auto repeat(3,minmax(0,1fr)); gap:14px;
+}
+body:not(.reading) .slide[data-slide-id="80"][data-layout="teaching-story"] :is(.story-scenario-head,.story-scenario) {
+  grid-template-columns:200px 440px minmax(0,1fr); gap:28px;
+}
+body:not(.reading) .slide[data-slide-id="80"][data-layout="teaching-story"] .story-scenario-head {
+  padding:16px 24px; font-size:24px;
+}
+body:not(.reading) .slide[data-slide-id="80"][data-layout="teaching-story"] .story-scenario {
+  padding:22px 24px; border-radius:5px;
+}
+body:not(.reading) .slide[data-slide-id="80"][data-layout="teaching-story"] .story-scenario-title strong {
+  font-size:24px; margin-bottom:10px;
+}
+body:not(.reading) .slide[data-slide-id="80"][data-layout="teaching-story"] .story-scenario-title h3 { font-size:32px; }
+body:not(.reading) .slide[data-slide-id="80"][data-layout="teaching-story"] .story-scenario p { font-size:27px; line-height:1.5; }
+
+body:not(.reading) .slide[data-slide-id="83"][data-layout="teaching-story"] .story-body {
+  grid-template-rows:minmax(0,1fr) auto; gap:24px;
+}
+body:not(.reading) .slide[data-slide-id="83"][data-layout="teaching-story"] .story-students {
+  min-height:0; grid-template-columns:1fr; grid-template-rows:repeat(3,minmax(0,1fr)); gap:14px;
+}
+body:not(.reading) .slide[data-slide-id="83"][data-layout="teaching-story"] .story-student {
+  display:grid; grid-template-columns:130px 390px minmax(0,1fr); align-items:center; gap:28px;
+  padding:22px 28px; border:1px solid var(--line); border-left:5px solid var(--jade); background:#f4f8fa;
+}
+body:not(.reading) .slide[data-slide-id="83"][data-layout="teaching-story"] .story-student:nth-child(2) { background:#eaf1f5; }
+body:not(.reading) .slide[data-slide-id="83"][data-layout="teaching-story"] .story-student strong { font-size:29px; }
+body:not(.reading) .slide[data-slide-id="83"][data-layout="teaching-story"] .story-student h3 { font-size:32px; line-height:1.4; margin:0; }
+body:not(.reading) .slide[data-slide-id="83"][data-layout="teaching-story"] .story-student p { font-size:30px; line-height:1.5; }
+body:not(.reading) .slide[data-slide-id="83"][data-layout="teaching-story"] .story-takeaway {
+  display:block; padding:20px 28px 23px; border-left:5px solid var(--jade); background:#e6eef1;
+}
+body:not(.reading) .slide[data-slide-id="83"][data-layout="teaching-story"] .story-takeaway strong {
+  display:block; font-size:24px; margin-bottom:7px;
+}
+body:not(.reading) .slide[data-slide-id="83"][data-layout="teaching-story"] .story-takeaway p {
+  font-size:33px; font-weight:700; line-height:1.4; color:var(--ink);
+}
+</style>
 </head>
 <body>
   <svg class="symbol-bank" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
