@@ -1,5 +1,11 @@
 # EduNexus 项目介绍主页
 
+**[打开最新版教学报告 PPT](https://zyh-cv.github.io/EduNexus-teaching-report/reports/college.html#s01)**
+
+报告主题：从结果评价到体验式学习。演示稿支持翻页、目录跳转和逐页讲稿，可直接将上面的链接分享给他人。
+
+本仓库基于 [bearcoder6/EduNexus-homepage](https://github.com/bearcoder6/EduNexus-homepage)，修改了报告中的“背景与挑战”部分，保留其余报告内容与资源。
+
 独立的静态展示站点。工作台由浏览器渲染预设界面与对话，不连接正式平台、不调用模型 API。
 
 ## 本地预览
@@ -18,7 +24,7 @@ python -m http.server 4173
 
 推送到 `main` 后，`.github/workflows/pages.yml` 自动部署；也可在 Actions 页面手动运行 **Deploy EduNexus homepage**。
 
-预期站点地址：https://bearcoder6.github.io/EduNexus-homepage/
+站点地址：https://zyh-cv.github.io/EduNexus-teaching-report/
 
 ## 页面资源
 
