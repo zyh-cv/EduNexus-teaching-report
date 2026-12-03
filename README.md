@@ -4,7 +4,7 @@
 
 报告主题：从结果评价到体验式学习。演示稿支持翻页、目录跳转和逐页讲稿，可直接将上面的链接分享给他人。
 
-本仓库基于 [bearcoder6/EduNexus-homepage](https://github.com/bearcoder6/EduNexus-homepage)，修改了报告中的“背景与挑战”部分，保留其余报告内容与资源。
+本仓库基于 [bearcoder6/EduNexus-homepage](https://github.com/bearcoder6/EduNexus-homepage)。当前报告以《1203演示》为底稿，更新公共事务和体验式学习案例，保留其余章节、课堂黑客松及配套演示资源。
 
 独立的静态展示站点。工作台由浏览器渲染预设界面与对话，不连接正式平台、不调用模型 API。
 
