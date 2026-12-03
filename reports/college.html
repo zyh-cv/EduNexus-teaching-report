@@ -4380,6 +4380,54 @@ body.reading .focus-array { gap:7px; }
 @media (prefers-reduced-motion:reduce) { .focus-image { transition:none!important; } }
 
 </style>
+<style id="right-notes-and-authentic-gallery">
+/* More room for annotations; authentic overview and question/answer pictures. */
+.slide:is([data-layout="focus-demo"],[data-layout="real-knowledge"],[data-layout="learning-triptych"]) { --emphasis:#b52b30; }
+.focus-layout,.real-knowledge-layout { grid-template-columns:minmax(0,2.35fr) minmax(0,1fr); gap:28px; }
+.real-knowledge-layout { display:grid; height:100%; min-height:0; }
+.slide[data-slide-id="69"] .deck-lead:empty { display:none; }
+.focus-copy { position:relative; display:block; height:100%; min-height:0; }
+.focus-note { position:absolute; top:0; left:0; right:0; padding:20px 23px; background:#e5eff5; border:1px solid #c0d2de; }
+.focus-note strong { display:block; margin:0 0 9px; color:var(--ink); font:750 25px/1.35 var(--sans); }
+.focus-note strong:empty { display:none; }
+.focus-note p { color:var(--slate); font:500 25px/1.5 var(--sans); }
+.focus-emphasis,.focus-emphasis.normal { position:absolute; top:51%; left:0; right:0; transform:translateY(-50%); padding:0; border:0; background:none; color:var(--emphasis); }
+.focus-emphasis h2 { border:2px solid var(--emphasis); background:#fff6f4; padding:12px 10px; text-align:center; font:750 29px/1.3 var(--sans); white-space:nowrap; margin:0 0 22px; }
+.focus-emphasis h2:empty { display:none; }
+.focus-emphasis p { padding:0; color:var(--emphasis); font:600 28px/1.6 var(--sans); }
+.focus-emphasis.text-emphasis p { border-left:4px solid var(--emphasis); padding:20px 22px; background:#fff3f1; }
+.slide[data-slide-id="77"] .focus-emphasis p { font-size:29px; line-height:1.6; }
+.slide[data-slide-id="69"] .focus-emphasis p { font-size:31px; line-height:1.6; }
+.slide[data-slide-id="69"] .focus-note p { font-size:28px; font-weight:650; }
+.focus-copy.no-top-note .focus-emphasis { top:48%; }
+body:not(.reading) .slide:is([data-layout="real-knowledge"],[data-layout="learning-triptych"]) .deck-title { font-size:52px; line-height:1.17; color:var(--emphasis); }
+body:not(.reading) .slide:is([data-layout="real-knowledge"],[data-layout="learning-triptych"]) .deck-lead { font-size:25px; line-height:1.4; margin-top:8px; }
+body:not(.reading) .slide:is([data-layout="real-knowledge"],[data-layout="learning-triptych"]) .slide-content { justify-content:stretch; margin:12px 0; }
+.teaching-triptych { display:grid; grid-template-columns:0.88fr 1.42fr; grid-template-rows:minmax(0,1fr) minmax(0,1fr); gap:18px; height:100%; min-height:0; }
+.authentic-shot { position:relative; min-height:0; min-width:0; border:1px solid #b7cbd7; background:white; overflow:hidden; }
+.authentic-shot button { display:block; padding:0; border:0; width:100%; height:100%; background:white; cursor:zoom-in; }
+.authentic-shot svg { display:block; width:100%; height:100%; }
+.authentic-shot figcaption { position:absolute; top:14px; right:14px; padding:10px 20px; background:#e8f2f8f5; border:1px solid #a8c3d4; box-shadow:0 3px 12px #13283c16; color:var(--ink); font:750 29px/1.3 var(--sans); pointer-events:none; }
+.triptych-shot-0 { grid-row:1 / 3; }
+.triptych-shot-1 { grid-column:2; grid-row:1; }
+.triptych-shot-2 { grid-column:2; grid-row:2; }
+.knowledge-pair { display:grid; grid-template-columns:1fr 1fr; gap:18px; height:100%; min-height:0; }
+.knowledge-pair .authentic-shot { display:grid; grid-template-rows:49px minmax(0,1fr); }
+.knowledge-pair .authentic-shot button { grid-row:2; }
+.knowledge-pair .authentic-shot figcaption { position:static; grid-row:1; grid-column:1; display:flex; align-items:center; justify-content:center; padding:8px 13px; border:0; border-bottom:1px solid #c2d4de; box-shadow:none; font-size:25px; background:#e7f0f6; }
+.knowledge-pair .authentic-shot button { grid-column:1; }
+body.reading .focus-copy { height:auto; display:flex; gap:16px; margin-top:16px; }
+body.reading .focus-note,body.reading .focus-emphasis { position:static; transform:none; }
+body.reading .focus-emphasis h2 { font-size:19px; white-space:normal; }
+body.reading .focus-note :is(strong,p),body.reading .focus-emphasis p,body.reading .slide[data-slide-id="69"] .focus-emphasis p,body.reading .slide[data-slide-id="69"] .focus-note p { font-size:18px; }
+body.reading .real-knowledge-layout { display:block; }
+body.reading .knowledge-pair { height:420px; gap:10px; }
+body.reading .knowledge-pair .authentic-shot figcaption { font-size:16px; }
+body.reading .teaching-triptych { grid-template-columns:1fr; grid-template-rows:repeat(3,260px); height:auto; }
+body.reading .triptych-shot-0,body.reading .triptych-shot-1,body.reading .triptych-shot-2 { grid-column:auto; grid-row:auto; }
+body.reading .authentic-shot figcaption { font-size:18px; padding:6px 10px; }
+
+</style>
 </head>
 <body>
   <svg class="symbol-bank" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -5303,12 +5351,12 @@ body.reading .focus-array { gap:7px; }
       "route": "live",
       "live": true,
       "layout": "focus-demo",
-      "title": "查培养方案时，按专业回到各自原表",
-      "lead": "同是 2025 级，普通计科和普通数科分别核对，各自返回适用原表",
+      "title": "每条回答都有据可依",
+      "lead": "",
       "data": {
-        "headline": "按专业分别核验",
-        "description": "同届不同专业分别查询课程要求，并回到各自适用的培养方案原表。",
-        "redEmphasis": false,
+        "headline": "",
+        "description": "支持逐条核对原文与出处，结论更可靠",
+        "redEmphasis": true,
         "fullImage": "affairs-cross-course-frame",
         "mediaKey": "zyh-case:media/ZAF-02/recording.mp4",
         "focusFrames": [
@@ -5325,7 +5373,7 @@ body.reading .focus-array { gap:7px; }
             "detail": "对照专业、课程代码、学分和学期。"
           },
           {
-            "label": "原表出处",
+            "label": "原文出处",
             "image": "affairs-cross-source-frame",
             "crop": [
               29,
@@ -5333,12 +5381,13 @@ body.reading .focus-array { gap:7px; }
               69,
               30
             ],
-            "caption": "运镜特写：两组结果各自对应原表引用入口。",
+            "caption": "运镜特写：两组结果各自对应原文引用入口。",
             "detail": "按专业打开来源，核对适用范围。"
           }
-        ]
+        ],
+        "sidebarNote": "同届不同专业的课程查询"
       },
-      "script": "这里保留跨专业查证案例，并放大实际查询结果。先对照两组课程，再放大各自的原表出处，说明同届不同专业也需要分开核验。",
+      "script": "这里展示同届不同专业的课程查询。先分别查看两组适用课程，再切换到原文出处，逐条核对材料和引用。我们希望每条回答都有据可依，通过支持逐条核对原文与出处，让结论更可靠。",
       "notes": "保留附件原第14页实录与来源，移除渠道对比，扩大单个演示画面。",
       "sources": [
         [
@@ -5827,58 +5876,63 @@ body.reading .focus-array { gap:7px; }
       "section": 2,
       "route": "live",
       "live": true,
-      "layout": "focus-demo",
+      "layout": "learning-triptych",
       "title": "推动“体验式学习”，打造算法学习新生态",
       "lead": "以《数据结构》的数组处理为例，连接知识学习、编程纠错与可视化推演",
       "data": {
-        "fullImage": "algorithm-main-chat",
-        "focusFrames": [
+        "shots": [
           {
             "label": "知识学习",
             "image": "algorithm-main-chat",
             "crop": [
               49,
               2,
-              49,
+              50,
               13
             ],
-            "headline": "逐步引导，层层递进",
-            "description": "学生提出初始的思路或疑问，智能体由此出发，提问交互，引导学生完善思维链路",
-            "caption": "知识学习入口：从学生对数组处理代码的疑问出发。",
-            "detail": "先看学生怎样提出问题，再沿执行状态完善理解。"
+            "size": [
+              1469,
+              3760
+            ],
+            "fit": "cover",
+            "align": "start"
           },
           {
-            "label": "OJ 与算法导师",
+            "label": "OJ与算法导师",
             "image": "algorithm-oj-review-failed",
             "crop": [
-              1,
-              13,
-              98,
-              84
+              0,
+              22,
+              100,
+              60
             ],
-            "headline": "边学边写，引导纠错",
-            "description": "根据学生当前代码及评测结果，针对性给出提示，启发学生自我纠错",
-            "caption": "OJ 与导师同屏：当前代码、评测结果和针对性提示可以一起核对。",
-            "detail": "从未通过的测试回到当前代码，理解后继续修改。"
+            "size": [
+              1400,
+              780
+            ],
+            "fit": "cover",
+            "align": "center"
           },
           {
             "label": "算法实验室",
             "image": "maxLabProof",
             "crop": [
               3,
-              6,
+              10,
               94,
-              88
+              54
             ],
-            "headline": "可视化讲解，交互式解答",
-            "description": "让学生逐轮交互，做出下一步的选择，配合动画与代码，让解题过程可视化",
-            "caption": "算法实验室：数组、当前变量和教学代码对应同一步。",
-            "detail": "先选择，再观察变量和代码怎样变化。"
+            "size": [
+              1120,
+              720
+            ],
+            "fit": "cover",
+            "align": "center"
           }
         ]
       },
-      "script": "以数据结构的数组处理为例，我们把体验式学习落实到三个环节。知识学习功能从学生的初始思路或疑问出发，通过提问交互，引导学生完善思维链路。OJ 平台与算法导师结合当前代码和评测结果，针对性提示，启发学生自我纠错。算法实验室让学生逐轮选择下一步，并用动画和代码呈现解题过程。下面依次展开这三个例子。",
-      "notes": "概览页仅展示本平台三个学习入口，使用附件内既有素材，不再与外部平台并排比较。",
+      "script": "这一页同时展示三个真实入口。知识学习从学生的疑问出发，OJ 与算法导师把编写、评测和纠错连在一起，算法实验室让数组与代码的执行过程可见。下面依次展开三部分。",
+      "notes": "同屏展示附件内三张真实截图的局部，右上角分别标注功能名称。点击任一画面可打开原图。",
       "sources": [],
       "evidence": [
         "工程实测"
@@ -5897,69 +5951,45 @@ body.reading .focus-array { gap:7px; }
       "section": 2,
       "route": "live",
       "live": true,
-      "layout": "focus-demo",
-      "title": "知识学习功能：逐步引导，层层递进",
-      "lead": "从“最大值能否从 0 开始”的初始想法出发，通过连续追问完善解题思路",
+      "layout": "real-knowledge",
+      "title": "知识学习：逐步引导，层层递进",
+      "lead": "从学生的二分查找疑问出发，结合数组与变量状态逐步分析",
       "data": {
         "headline": "逐步引导，层层递进",
         "description": "学生提出初始的思路或疑问，智能体由此出发，提问交互，引导学生完善思维链路",
-        "fullImage": "algorithm-main-chat",
-        "focusFrames": [
+        "sidebarNote": false,
+        "shots": [
           {
-            "type": "conversation",
-            "label": "提出初始想法",
-            "values": [
-              3,
-              9,
+            "label": "学生提问",
+            "image": "algorithm-main-chat",
+            "crop": [
+              49,
               2,
-              9,
-              4
+              50,
+              13
             ],
-            "student": "我想先把最大值设为 0，再逐个比较数组里的数，这样可以吗？",
-            "tutor": "先用 [3,9,2,9,4] 试一轮。读到 3、再读到 9 时，当前最大值分别会怎样变化？",
-            "caption": "教学交互示例：从学生自己的初始思路开始。",
-            "detail": "让学生先说出判断与理由。"
+            "size": [
+              1469,
+              3760
+            ],
+            "fit": "cover",
+            "align": "start"
           },
           {
-            "type": "conversation",
-            "label": "追问一个新条件",
-            "values": [
-              -1,
-              -2,
-              -3
+            "label": "智能体回答",
+            "image": "algorithm-main-chat",
+            "crop": [
+              1,
+              18,
+              62,
+              20
             ],
-            "student": "先变成 3，再变成 9，后面的 2 不会让最大值更新。",
-            "tutor": "如果输入全是负数呢？请用 [−1,−2,−3] 推一轮：初始的 0 会被替换吗？",
-            "caption": "教学交互示例：通过改变输入条件，暴露原有想法的限制。",
-            "detail": "由一个具体反例引导下一层思考。"
-          },
-          {
-            "type": "conversation",
-            "label": "完善更新规则",
-            "values": [
-              -1,
-              -2,
-              -3
+            "size": [
+              1469,
+              3760
             ],
-            "student": "不会被替换，程序会输出 0，可是 0 根本不在数组里。",
-            "tutor": "那么，初始候选值应该从哪里来？改用第一个元素后，后续遇到什么情况才更新？",
-            "caption": "教学交互示例：学生解释错因，智能体继续追问规则。",
-            "detail": "让学生自己建立初始化与更新条件。"
-          },
-          {
-            "type": "conversation",
-            "label": "形成可验证的思路",
-            "values": [
-              3,
-              9,
-              2,
-              9,
-              4
-            ],
-            "student": "用第一个元素作为初值，遍历剩余元素，只在遇到更大的数时更新。",
-            "tutor": "请把这条规则写成代码，再用普通输入、重复值和全负数输入验证。",
-            "caption": "教学交互示例：把解释落实为代码，再进入练习与评测。",
-            "detail": "知识理解接到后续的编程实践。"
+            "fit": "cover",
+            "align": "start"
           }
         ]
       },
@@ -5971,11 +6001,11 @@ body.reading .focus-array { gap:7px; }
         "step": 2,
         "part": 1
       },
-      "script": "先看知识学习功能。学生提出“最大值能否先设为零”的初始想法，智能体先让他对普通数组推演，再换成全负数输入，追问零会不会被替换。学生发现零不在输入中，进一步提出用第一个元素初始化、只在遇到更大值时更新。这是按课堂目标组织的教学交互示例，重点是学生通过连续追问自己完善思路，再把规则写成代码。",
-      "notes": "本页为根据用户指定教学目标组织的交互示例，不冒充平台运行实录。原始问答按钮保留附件中的二分查找静态分析素材，供核对知识学习入口。",
+      "script": "这里换回原始问答素材。左侧是学生提出的真实疑问：二分查找有时不结束，空数组也会报错。右侧截取智能体回复中的静态分析和手动推演，沿着数组、边界和循环状态定位问题。教师可以在关键步骤继续追问，让学生解释为什么区间没有缩小，以及边界应该怎样更新。",
+      "notes": "两幅画面均从附件 algorithm-main-chat 原始长截图中取局部，分别展示学生提问与智能体回答。没有生成或改写截图中的对话。原回复注明本轮未执行代码，讲解按静态分析与手动推演表述。",
       "sources": [],
       "evidence": [
-        "教学交互示例"
+        "原始问答素材"
       ]
     },
     {
@@ -7438,7 +7468,7 @@ body.reading .focus-array { gap:7px; }
       "live": true
     }
   ],
-  "revision": "college-1203-large-demos-20261203"
+  "revision": "college-1203-real-media-sidebars-20261203"
 }
 </script>
   <script id="report-assets" type="application/json">
@@ -12818,6 +12848,35 @@ Expecting `+de.join(", ")+", got '"+(this.terminals_[q]||q)+"'":fe="Parse error 
       frame.values.map(v => '<span>' + esc(v) + '</span>').join('') + '</div><section class="focus-message student"><strong>学生</strong><p>' + esc(frame.student) + '</p></section><section class="focus-message tutor"><strong>知识学习智能体</strong><p>' + esc(frame.tutor) + '</p></section></div>';
   }
 
+  function teachingSidebar(data, frame = {}) {
+    const hasNote = data.sidebarNote !== false;
+    const noteTitle = typeof data.sidebarNote === 'string' ? '' : frame.label ?? '';
+    const noteText = typeof data.sidebarNote === 'string' ? data.sidebarNote : frame.detail ?? '';
+    const headline = frame.headline ?? data.headline ?? '';
+    const description = frame.description ?? data.description ?? '';
+    return '<aside class="focus-copy' + (hasNote ? ' has-top-note' : ' no-top-note') + '">' +
+      (hasNote ? '<div class="focus-note"><strong data-focus-label>' + esc(noteTitle) + '</strong><p data-focus-detail>' + esc(noteText) + '</p></div>' : '') +
+      '<div class="focus-emphasis' + (headline ? ' has-keyline' : ' text-emphasis') + '"><h2>' + esc(headline) + '</h2><p>' + esc(description) + '</p></div></aside>';
+  }
+
+  function authenticTeachingShot(item, className = '') {
+    const [width,height] = item.size;
+    const [x,y,w,h] = item.crop.map(v => v / 100);
+    const box = [width*x,height*y,width*w,height*h].join(' ');
+    const src = assets[item.image];
+    return '<figure class="authentic-shot ' + className + '"><button type="button" data-comparison-zoom="' + esc(item.label) + '" aria-label="放大' + esc(item.label) + '原图">' +
+      '<svg viewBox="' + box + '" preserveAspectRatio="' + (item.fit === 'cover' ? item.align === 'start' ? 'xMinYMin slice' : 'xMidYMid slice' : 'xMidYMin meet') + '" role="img" aria-label="' + esc(item.label) + '"><image href="' + esc(src) + '" width="' + width + '" height="' + height + '" /></svg>' +
+      '<img class="focus-hidden-proof" src="' + esc(src) + '" alt="' + esc(item.label) + '原始画面"></button><figcaption>' + esc(item.label) + '</figcaption></figure>';
+  }
+
+  function teachingTriptych(data) {
+    return '<div class="teaching-triptych">' + data.shots.map((shot,index) => authenticTeachingShot(shot,'triptych-shot-'+index)).join('') + '</div>';
+  }
+
+  function realKnowledgePair(data) {
+    return '<div class="real-knowledge-layout"><div class="knowledge-pair">' + data.shots.map(shot => authenticTeachingShot(shot)).join('') + '</div>' + teachingSidebar(data) + '</div>';
+  }
+
   function focusTeachingDemo(data) {
     const first = data.focusFrames[0];
     const tabs = data.focusFrames.map((frame,index) => '<button type="button" data-focus-step="' + index + '" aria-pressed="' + (index === 0) + '">' + esc(frame.label) + '</button>').join('');
@@ -12828,7 +12887,7 @@ Expecting `+de.join(", ")+", got '"+(this.terminals_[q]||q)+"'":fe="Parse error 
       : '<button type="button" class="focus-proof" data-zoom-media="' + esc(data.mediaKey) + '" data-zoom-title="' + esc(data.mediaTitle ?? '完整演示') + '">打开原演示</button>' : '';
     return '<div class="focus-layout"><figure class="focus-exhibit"><div class="focus-toolbar"><div class="focus-tabs" role="group" aria-label="本页演示步骤">' + tabs + '</div>' + proof + clip + '</div><div class="focus-viewport" data-focus-viewport>' +
       image(first.image,'演示画面','focus-image') + '<video class="focus-video" hidden controls playsinline preload="none"></video><div class="focus-native"' + (native ? '' : ' hidden') + '>' + native + '</div></div><figcaption class="focus-caption">' + esc(first.caption) + '</figcaption></figure>' +
-      '<aside class="focus-copy"><div class="focus-emphasis' + (data.redEmphasis === false ? ' normal' : '') + '"><h2>' + esc(first.headline ?? data.headline ?? '').replace('，','，<br>') + '</h2><p>' + esc(first.description ?? data.description) + '</p></div><div class="focus-step-copy"><strong data-focus-label>' + esc(first.label) + '</strong><p data-focus-detail>' + esc(first.detail ?? '') + '</p></div></aside></div>';
+      teachingSidebar(data,first) + '</div>';
   }
 
   function positionFocusTeachingImage() {
@@ -12878,10 +12937,12 @@ Expecting `+de.join(", ")+", got '"+(this.terminals_[q]||q)+"'":fe="Parse error 
       }
       positionFocusTeachingImage();
     }
-    article.querySelector('.focus-emphasis h2').innerHTML = esc(frame.headline ?? data.headline ?? '').replace('，','，<br>');
+    article.querySelector('.focus-emphasis h2').textContent = frame.headline ?? data.headline ?? '';
     article.querySelector('.focus-emphasis p').textContent = frame.description ?? data.description;
-    article.querySelector('[data-focus-label]').textContent = frame.label;
-    article.querySelector('[data-focus-detail]').textContent = frame.detail ?? '';
+    const noteLabel=article.querySelector('[data-focus-label]');
+    const noteDetail=article.querySelector('[data-focus-detail]');
+    if(noteLabel)noteLabel.textContent=typeof data.sidebarNote==='string'?'':frame.label;
+    if(noteDetail)noteDetail.textContent=typeof data.sidebarNote==='string'?data.sidebarNote:frame.detail??'';
     article.querySelector('.focus-caption').textContent = frame.caption;
     for (const button of article.querySelectorAll('[data-focus-step]')) button.setAttribute('aria-pressed',String(Number(button.dataset.focusStep) === beat));
     article.dataset.beat = beat;
@@ -12903,6 +12964,8 @@ Expecting `+de.join(", ")+", got '"+(this.terminals_[q]||q)+"'":fe="Parse error 
       case 'ppt-prep-comparison': return pptPrepComparison(d);
       case 'comparison-demo': return comparisonDemo(d);
       case 'comparison-exhibit': return ownComparisonExhibit(d);
+      case 'learning-triptych': return teachingTriptych(d);
+      case 'real-knowledge': return realKnowledgePair(d);
       case 'focus-demo': return focusTeachingDemo(d);
       case 'algorithm-overview': return algorithmOverview(d);
       case 'algorithm-oj-case': return algorithmOjCase(d);
